@@ -366,6 +366,7 @@ a.buy-text { color:var(--enji); }
 .site-figure img { margin:auto; width:100%; object-fit:contain; }
 .site-figure figcaption { padding:10px 14px; font-size:13px; color:#555; border:1px solid var(--line); border-top:0; }
 .seat-map,.access-map { max-width:980px; margin:20px auto; }
+.child-note { max-width:980px; margin:20px auto; } .child-rules { margin:10px 0 0; padding-left:1.3em; } .child-rules li { margin:6px 0; line-height:1.8; }
 .seat-map img { max-height:880px; } .access-map img { max-height:720px; }
 .shop-figure img { max-height:470px; object-fit:cover; }
 .table-scroll { overflow-x:auto; }
