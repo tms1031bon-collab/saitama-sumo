@@ -490,7 +490,7 @@ a.sponsor-logo:hover { border-color:var(--enji); }
   #outline .info-table td { width:auto; overflow-wrap:anywhere; }
   .service-table th, .service-table td { padding:8px 6px; font-size:12px; overflow-wrap:anywhere; }
 }
-#highlight .card img { display:block; width:100%; height:auto; aspect-ratio:16 / 10; object-fit:contain; background:var(--washi-dark); }
+#highlight .card img { display:block; width:100%; height:auto; aspect-ratio:3 / 2; object-fit:contain; background:var(--washi-dark); }
 .contact-guide-grid,.volunteer-tasks { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
 .contact-guide-link,.volunteer-tasks article { display:block; padding:16px 18px; background:#fff; border:1px solid var(--line); }
 .contact-guide-link { text-decoration:none; border-left:4px solid var(--enji); }
